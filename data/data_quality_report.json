@@ -1,0 +1,10 @@
+{
+  "initial_rows": 1351,
+  "missing_rows_removed": 0,
+  "duplicate_timestamps_removed": 0,
+  "invalid_ohlc_rows_removed": 0,
+  "final_rows": 1351,
+  "sessions": 18,
+  "first_timestamp": "2023-04-03 09:15:00",
+  "last_timestamp": "2023-05-02 15:30:00"
+}

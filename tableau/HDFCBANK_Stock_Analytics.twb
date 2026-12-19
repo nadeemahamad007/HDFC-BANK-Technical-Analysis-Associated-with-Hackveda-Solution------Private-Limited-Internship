@@ -1,0 +1,2263 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook xmlns:user="http://www.tableausoftware.com/xml/user" original-version="18.1" source-build="2026.1.1 (20261.26.0410.0924)" source-platform="win" version="18.1">
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+    <preference name="ui.shelf.height" value="26" />
+    <color-palette custom="true" name="Return Direction" type="regular">
+      <color>#e85d75</color>
+      <color>#0d9488</color>
+    </color-palette>
+  </preferences>
+  <datasources>
+    <datasource caption="HDFCBANK_cleaned_analytics" inline="true" name="federated.0c8y5nm0d1sibq15tl9zu1ojgj4w" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="HDFCBANK_cleaned_analytics" name="textscan.0yy3g4w1uzi9qe1ezyu3g13f1jka">
+            <connection class="textscan" directory="../data" filename="HDFCBANK_cleaned_analytics.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.0yy3g4w1uzi9qe1ezyu3g13f1jka" name="HDFCBANK_cleaned_analytics.csv" table="[HDFCBANK_cleaned_analytics#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_IN" separator=",">
+            <column datatype="datetime" name="Date" ordinal="0" />
+            <column datatype="real" name="Open" ordinal="1" />
+            <column datatype="real" name="High" ordinal="2" />
+            <column datatype="real" name="Low" ordinal="3" />
+            <column datatype="real" name="Close" ordinal="4" />
+            <column datatype="integer" name="Volume" ordinal="5" />
+            <column datatype="date" name="SessionDate" ordinal="6" />
+            <column datatype="datetime" name="Time" ordinal="7" />
+            <column datatype="integer" name="Year" ordinal="8" />
+            <column datatype="string" name="Month" ordinal="9" />
+            <column datatype="string" name="DayOfWeek" ordinal="10" />
+            <column datatype="real" name="BarReturnPct" ordinal="11" />
+            <column datatype="real" name="PriceChange" ordinal="12" />
+            <column datatype="real" name="SMA20" ordinal="13" />
+            <column datatype="real" name="SMA50" ordinal="14" />
+            <column datatype="real" name="EMA20" ordinal="15" />
+            <column datatype="real" name="EMA50" ordinal="16" />
+            <column datatype="real" name="Range" ordinal="17" />
+            <column datatype="real" name="RangePct" ordinal="18" />
+            <column datatype="real" name="TypicalPrice" ordinal="19" />
+            <column datatype="real" name="VWAP" ordinal="20" />
+            <column datatype="real" name="RSI14" ordinal="21" />
+            <column datatype="real" name="MACD" ordinal="22" />
+            <column datatype="real" name="MACDSignal" ordinal="23" />
+            <column datatype="real" name="MACDHist" ordinal="24" />
+            <column datatype="real" name="BBUpper" ordinal="25" />
+            <column datatype="real" name="BBLower" ordinal="26" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="capability">
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="character-set">"UTF-8"</attribute>
+              <attribute datatype="string" name="collation">"en_GB"</attribute>
+              <attribute datatype="string" name="currency">"₹"</attribute>
+              <attribute datatype="string" name="field-delimiter">","</attribute>
+              <attribute datatype="string" name="header-row">"true"</attribute>
+              <attribute datatype="string" name="locale">"en_IN"</attribute>
+              <attribute datatype="string" name="single-char">""</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Date</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Open</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Open]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Open</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>High</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[High]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>High</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Low</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Low]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Low</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Close]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Close</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Volume</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Volume]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Volume</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SessionDate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[SessionDate]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>SessionDate</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Time</remote-name>
+            <remote-type>134</remote-type>
+            <local-name>[Time]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Time</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Hour</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Month]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Month</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DayOfWeek</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DayOfWeek]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>DayOfWeek</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>BarReturnPct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BarReturnPct]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>BarReturnPct</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>PriceChange</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PriceChange]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>PriceChange</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SMA20</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SMA20]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>SMA20</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SMA50</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SMA50]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>SMA50</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EMA20</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[EMA20]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>EMA20</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EMA50</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[EMA50]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>EMA50</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Range</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Range]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Range</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>RangePct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RangePct]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>RangePct</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>TypicalPrice</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TypicalPrice]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>TypicalPrice</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>VWAP</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VWAP]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>VWAP</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>RSI14</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RSI14]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>RSI14</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MACD</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MACD]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>MACD</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MACDSignal</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MACDSignal]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>MACDSignal</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MACDHist</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MACDHist]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>MACDHist</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>BBUpper</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BBUpper]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>BBUpper</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>BBLower</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BBLower]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>BBLower</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column caption="BB Lower" datatype="real" name="[BBLower]" role="measure" type="quantitative" />
+      <column caption="BB Upper" datatype="real" name="[BBUpper]" role="measure" type="quantitative" />
+      <column caption="Bar Return Pct" datatype="real" name="[BarReturnPct]" role="measure" type="quantitative" />
+      <column caption="Return Direction" datatype="string" name="[Calculation_1213096255152128]" role="measure" type="nominal">
+        <calculation class="tableau" formula="IF AVG([BarReturnPct]) &gt;= 0 THEN &quot;Positive&quot;&#13;&#10;ELSE &quot;Negative&quot;&#13;&#10;END" />
+      </column>
+      <column datatype="real" name="[Close]" role="measure" type="quantitative" />
+      <column datatype="datetime" name="[Date]" role="dimension" type="ordinal" />
+      <column caption="Day Of Week" datatype="string" name="[DayOfWeek]" role="dimension" type="nominal" />
+      <column caption="Ema20" datatype="real" name="[EMA20]" role="measure" type="quantitative" />
+      <column caption="Ema50" datatype="real" name="[EMA50]" role="measure" type="quantitative" />
+      <column datatype="real" name="[High]" role="measure" type="quantitative" />
+      <column datatype="real" name="[Low]" role="measure" type="quantitative" />
+      <column caption="MACD Hist" datatype="real" name="[MACDHist]" role="measure" type="quantitative" />
+      <column caption="MACD Signal" datatype="real" name="[MACDSignal]" role="measure" type="quantitative" />
+      <column caption="Macd" datatype="real" name="[MACD]" role="measure" type="quantitative" />
+      <column datatype="real" name="[Open]" role="measure" type="quantitative" />
+      <column caption="Price Change" datatype="real" name="[PriceChange]" role="measure" type="quantitative" />
+      <column caption="Rsi14" datatype="real" name="[RSI14]" role="measure" type="quantitative" />
+      <column caption="Range Pct" datatype="real" name="[RangePct]" role="measure" type="quantitative" />
+      <column datatype="real" name="[Range]" role="measure" type="quantitative" />
+      <column caption="Sma20" datatype="real" name="[SMA20]" role="measure" type="quantitative" />
+      <column caption="Sma50" datatype="real" name="[SMA50]" role="measure" type="quantitative" />
+      <column caption="Session Date" datatype="date" name="[SessionDate]" role="dimension" type="ordinal" />
+      <column aggregation="Hour" datatype="datetime" name="[Time]" role="dimension" type="ordinal" />
+      <column caption="Typical Price" datatype="real" name="[TypicalPrice]" role="measure" type="quantitative" />
+      <column caption="Vwap" datatype="real" name="[VWAP]" role="measure" type="quantitative" />
+      <column datatype="integer" name="[Volume]" role="measure" type="quantitative" />
+      <column datatype="integer" name="[Year]" role="dimension" type="quantitative" />
+      <column caption="HDFCBANK_cleaned_analytics.csv" datatype="table" name="[__tableau_internal_object_id__].[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]" role="measure" type="quantitative" />
+      <column-instance column="[__tableau_internal_object_id__].[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]" derivation="Count" name="[__tableau_internal_object_id__].[cnt:HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[BarReturnPct]" derivation="Avg" name="[avg:BarReturnPct:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Close]" derivation="Avg" name="[avg:Close:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[SMA20]" derivation="Avg" name="[avg:SMA20:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[SMA50]" derivation="Avg" name="[avg:SMA50:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Volume]" derivation="Avg" name="[avg:Volume:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Volume]" derivation="Count" name="[cnt:Volume:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[BBLower]" derivation="Sum" name="[sum:BBLower:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[BBUpper]" derivation="Sum" name="[sum:BBUpper:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[BarReturnPct]" derivation="Sum" name="[sum:BarReturnPct:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Close]" derivation="Sum" name="[sum:Close:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[EMA20]" derivation="Sum" name="[sum:EMA20:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[EMA50]" derivation="Sum" name="[sum:EMA50:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[High]" derivation="Sum" name="[sum:High:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Low]" derivation="Sum" name="[sum:Low:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[MACD]" derivation="Sum" name="[sum:MACD:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[MACDHist]" derivation="Sum" name="[sum:MACDHist:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[MACDSignal]" derivation="Sum" name="[sum:MACDSignal:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Open]" derivation="Sum" name="[sum:Open:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[PriceChange]" derivation="Sum" name="[sum:PriceChange:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[RSI14]" derivation="Sum" name="[sum:RSI14:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Range]" derivation="Sum" name="[sum:Range:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[RangePct]" derivation="Sum" name="[sum:RangePct:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[SMA20]" derivation="Sum" name="[sum:SMA20:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[SMA50]" derivation="Sum" name="[sum:SMA50:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[TypicalPrice]" derivation="Sum" name="[sum:TypicalPrice:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[VWAP]" derivation="Sum" name="[sum:VWAP:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Volume]" derivation="Sum" name="[sum:Volume:qk]" pivot="key" type="quantitative" />
+      <column-instance column="[Calculation_1213096255152128]" derivation="User" name="[usr:Calculation_1213096255152128:nk]" pivot="key" type="nominal" />
+      <group caption="Action (Date)" hidden="true" name="[Action (Date)]" name-style="unqualified" user:auto-column="sheet_link">
+        <groupfilter function="crossjoin">
+          <groupfilter function="level-members" level="[Date]" />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific="false" count="-1" enabled="true" object-id="" units="records">
+        <connection access_mode="readonly" author-locale="en_US" class="hyper" dbname="../data/HDFCBANK_cleaned_analytics.hyper" default-settings="hyper" schema="Extract" sslmode="" tablename="Extract" update-time="11/04/2026 03:42:01 PM" username="tableau_internal_user">
+          <relation name="Extract" table="[Extract].[Extract]" type="table" />
+          <metadata-records>
+            <metadata-record class="column">
+              <remote-name>Date</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>0</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Open</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Open]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Open</remote-alias>
+              <ordinal>1</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>654</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>High</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[High]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>High</remote-alias>
+              <ordinal>2</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>613</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Low</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Low]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Low</remote-alias>
+              <ordinal>3</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>646</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Close</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Close]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Close</remote-alias>
+              <ordinal>4</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>660</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Volume</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Volume]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Volume</remote-alias>
+              <ordinal>5</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1339</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>SessionDate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[SessionDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SessionDate</remote-alias>
+              <ordinal>6</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Time</remote-name>
+              <remote-type>134</remote-type>
+              <local-name>[Time]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time</remote-alias>
+              <ordinal>7</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Hour</aggregation>
+              <approx-count>76</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Year</remote-alias>
+              <ordinal>8</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Month</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Month</remote-alias>
+              <ordinal>9</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RGB" />
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>DayOfWeek</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[DayOfWeek]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DayOfWeek</remote-alias>
+              <ordinal>10</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RGB" />
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>BarReturnPct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[BarReturnPct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BarReturnPct</remote-alias>
+              <ordinal>11</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1227</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>PriceChange</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[PriceChange]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PriceChange</remote-alias>
+              <ordinal>12</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>248</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>SMA20</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[SMA20]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SMA20</remote-alias>
+              <ordinal>13</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1149</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>SMA50</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[SMA50]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SMA50</remote-alias>
+              <ordinal>14</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1189</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>EMA20</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[EMA20]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EMA20</remote-alias>
+              <ordinal>15</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>EMA50</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[EMA50]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EMA50</remote-alias>
+              <ordinal>16</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Range</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Range]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Range</remote-alias>
+              <ordinal>17</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>184</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>RangePct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[RangePct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>RangePct</remote-alias>
+              <ordinal>18</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1293</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>TypicalPrice</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TypicalPrice]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TypicalPrice</remote-alias>
+              <ordinal>19</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>977</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>VWAP</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[VWAP]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>VWAP</remote-alias>
+              <ordinal>20</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1339</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>RSI14</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[RSI14]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>RSI14</remote-alias>
+              <ordinal>21</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1251</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>MACD</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MACD]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MACD</remote-alias>
+              <ordinal>22</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>MACDSignal</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MACDSignal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MACDSignal</remote-alias>
+              <ordinal>23</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>MACDHist</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MACDHist]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MACDHist</remote-alias>
+              <ordinal>24</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>BBUpper</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[BBUpper]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BBUpper</remote-alias>
+              <ordinal>25</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1307</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>BBLower</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[BBLower]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BBLower</remote-alias>
+              <ordinal>26</ordinal>
+              <family>HDFCBANK_cleaned_analytics.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1307</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <style>
+        <style-rule element="mark">
+          <encoding attr="color" field="[:Measure Names]" type="palette">
+            <map to="#499894">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Low:qk]"</bucket>
+            </map>
+            <map to="#4e79a7">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]"</bucket>
+            </map>
+            <map to="#4e79a7">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Volume:qk]"</bucket>
+            </map>
+            <map to="#4e79a7">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[cnt:Volume:qk]"</bucket>
+            </map>
+            <map to="#4e79a7">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:BBLower:qk]"</bucket>
+            </map>
+            <map to="#4e79a7">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Close:qk]"</bucket>
+            </map>
+            <map to="#4e79a7">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Volume:qk]"</bucket>
+            </map>
+            <map to="#59a14f">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[__tableau_internal_object_id__].[cnt:HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3:qk]"</bucket>
+            </map>
+            <map to="#79706e">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Open:qk]"</bucket>
+            </map>
+            <map to="#86bcb6">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:MACDHist:qk]"</bucket>
+            </map>
+            <map to="#8cd17d">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:EMA20:qk]"</bucket>
+            </map>
+            <map to="#a0cbe8">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:BBUpper:qk]"</bucket>
+            </map>
+            <map to="#a0cbe8">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:VWAP:qk]"</bucket>
+            </map>
+            <map to="#b07aa1">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:RSI14:qk]"</bucket>
+            </map>
+            <map to="#b6992d">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:EMA50:qk]"</bucket>
+            </map>
+            <map to="#bab0ac">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:PriceChange:qk]"</bucket>
+            </map>
+            <map to="#d37295">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Range:qk]"</bucket>
+            </map>
+            <map to="#d7b5a6">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:TypicalPrice:qk]"</bucket>
+            </map>
+            <map to="#e15759">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA50:qk]"</bucket>
+            </map>
+            <map to="#e15759">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:MACDSignal:qk]"</bucket>
+            </map>
+            <map to="#e15759">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:SMA50:qk]"</bucket>
+            </map>
+            <map to="#f1ce63">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:High:qk]"</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:BarReturnPct:qk]"</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]"</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:BarReturnPct:qk]"</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:SMA20:qk]"</bucket>
+            </map>
+            <map to="#fabfd2">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:RangePct:qk]"</bucket>
+            </map>
+            <map to="#ff9d9a">
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:MACD:qk]"</bucket>
+            </map>
+          </encoding>
+          <encoding attr="color" field="[usr:Calculation_1213096255152128:nk]" palette="Return Direction" type="palette">
+            <map to="#0d9488">
+              <bucket>"Positive"</bucket>
+            </map>
+            <map to="#e85d75">
+              <bucket>"Negative"</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;India&quot;" />
+      </semantic-values>
+      <field-sort-info field-sort-order-type="custom-order">
+        <field-sort-custom-order field="Date" />
+        <field-sort-custom-order field="Calculation_1213096255152128" />
+        <field-sort-custom-order field="Open" />
+        <field-sort-custom-order field="High" />
+        <field-sort-custom-order field="Low" />
+        <field-sort-custom-order field="Close" />
+        <field-sort-custom-order field="Volume" />
+        <field-sort-custom-order field="SessionDate" />
+        <field-sort-custom-order field="Time" />
+        <field-sort-custom-order field="Year" />
+        <field-sort-custom-order field="Month" />
+        <field-sort-custom-order field="DayOfWeek" />
+        <field-sort-custom-order field="BarReturnPct" />
+        <field-sort-custom-order field="PriceChange" />
+        <field-sort-custom-order field="SMA20" />
+        <field-sort-custom-order field="SMA50" />
+        <field-sort-custom-order field="EMA20" />
+        <field-sort-custom-order field="EMA50" />
+        <field-sort-custom-order field="Range" />
+        <field-sort-custom-order field="RangePct" />
+        <field-sort-custom-order field="TypicalPrice" />
+        <field-sort-custom-order field="VWAP" />
+        <field-sort-custom-order field="RSI14" />
+        <field-sort-custom-order field="MACD" />
+        <field-sort-custom-order field="MACDSignal" />
+        <field-sort-custom-order field="MACDHist" />
+        <field-sort-custom-order field="BBUpper" />
+        <field-sort-custom-order field="BBLower" />
+        <field-sort-custom-order field="Geometry (generated)" />
+        <field-sort-custom-order field="Latitude (generated)" />
+        <field-sort-custom-order field="Longitude (generated)" />
+        <field-sort-custom-order field=":Measure Names" />
+        <field-sort-custom-order field="Multiple Values" />
+      </field-sort-info>
+      <object-graph>
+        <objects>
+          <object caption="HDFCBANK_cleaned_analytics.csv" id="HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3">
+            <properties context="">
+              <relation connection="textscan.0yy3g4w1uzi9qe1ezyu3g13f1jka" name="HDFCBANK_cleaned_analytics.csv" table="[HDFCBANK_cleaned_analytics#csv]" type="table">
+                <columns character-set="UTF-8" header="yes" locale="en_IN" separator=",">
+                  <column datatype="datetime" name="Date" ordinal="0" />
+                  <column datatype="real" name="Open" ordinal="1" />
+                  <column datatype="real" name="High" ordinal="2" />
+                  <column datatype="real" name="Low" ordinal="3" />
+                  <column datatype="real" name="Close" ordinal="4" />
+                  <column datatype="integer" name="Volume" ordinal="5" />
+                  <column datatype="date" name="SessionDate" ordinal="6" />
+                  <column datatype="datetime" name="Time" ordinal="7" />
+                  <column datatype="integer" name="Year" ordinal="8" />
+                  <column datatype="string" name="Month" ordinal="9" />
+                  <column datatype="string" name="DayOfWeek" ordinal="10" />
+                  <column datatype="real" name="BarReturnPct" ordinal="11" />
+                  <column datatype="real" name="PriceChange" ordinal="12" />
+                  <column datatype="real" name="SMA20" ordinal="13" />
+                  <column datatype="real" name="SMA50" ordinal="14" />
+                  <column datatype="real" name="EMA20" ordinal="15" />
+                  <column datatype="real" name="EMA50" ordinal="16" />
+                  <column datatype="real" name="Range" ordinal="17" />
+                  <column datatype="real" name="RangePct" ordinal="18" />
+                  <column datatype="real" name="TypicalPrice" ordinal="19" />
+                  <column datatype="real" name="VWAP" ordinal="20" />
+                  <column datatype="real" name="RSI14" ordinal="21" />
+                  <column datatype="real" name="MACD" ordinal="22" />
+                  <column datatype="real" name="MACDSignal" ordinal="23" />
+                  <column datatype="real" name="MACDHist" ordinal="24" />
+                  <column datatype="real" name="BBUpper" ordinal="25" />
+                  <column datatype="real" name="BBLower" ordinal="26" />
+                </columns>
+              </relation>
+            </properties>
+            <properties context="extract">
+              <relation name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption="Filter 2 (generated)" name="[Action2_552D120632274E5B8F44AAF5989B7F25]">
+      <activation auto-clear="true" type="on-select" />
+      <source dashboard="Dashboard 1" type="sheet" worksheet="Session Returns" />
+      <command command="tsc:tsl-filter">
+        <param name="exclude" value="HDFC Bank | Closing Price &amp; Moving Averages" />
+        <param name="special-fields" value="all" />
+        <param name="target" value="Dashboard 1" />
+      </command>
+    </action>
+    <action caption="Filter 1 (generated)" name="[Action2_D7318EE30228499D8780E2CD9C31AE38]">
+      <activation auto-clear="true" type="on-select" />
+      <source dashboard="Dashboard 1" type="sheet" worksheet="HDFC Bank | Closing Price &amp; Moving Averages" />
+      <command command="tsc:tsl-filter">
+        <param name="exclude" value="HDFC Bank | Closing Price &amp; Moving Averages" />
+        <param name="special-fields" value="all" />
+        <param name="target" value="Dashboard 1" />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet lock-quick-filters="true" name="HDFC Bank | Closing Price &amp; Moving Averages">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial">HDFC Bank | Closing Price &amp; Moving Averages</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="HDFCBANK_cleaned_analytics" name="federated.0c8y5nm0d1sibq15tl9zu1ojgj4w" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0c8y5nm0d1sibq15tl9zu1ojgj4w">
+            <column datatype="real" name="[Close]" role="measure" type="quantitative" />
+            <column datatype="datetime" name="[Date]" role="dimension" type="ordinal" />
+            <column caption="Sma20" datatype="real" name="[SMA20]" role="measure" type="quantitative" />
+            <column caption="Sma50" datatype="real" name="[SMA50]" role="measure" type="quantitative" />
+            <column-instance column="[Close]" derivation="Avg" name="[avg:Close:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[SMA20]" derivation="Avg" name="[avg:SMA20:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[SMA50]" derivation="Avg" name="[avg:SMA50:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Date]" derivation="None" name="[none:Date:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Close]" derivation="Sum" name="[sum:Close:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]">
+            <groupfilter function="union" user:op="manual">
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]&quot;" />
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]&quot;" />
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA50:qk]&quot;" />
+            </groupfilter>
+          </filter>
+          <manual-sort column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]" direction="ASC">
+            <dictionary>
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]"</bucket>
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA50:qk]"</bucket>
+              <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]"</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class="quantitative" column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]" included-values="in-range" />
+          <filter class="quantitative" column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]" included-values="in-range" />
+          <slices>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]</column>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]</column>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <encoding attr="space" field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Multiple Values]" field-type="quantitative" max="1710" min="1595" range-type="fixed" scope="rows" type="space" />
+            <format attr="title" class="0" field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Multiple Values]" scope="rows" value="Price (₹)" />
+          </style-rule>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]" type="palette">
+              <map to="#4E79A7">
+                <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]"</bucket>
+              </map>
+              <map to="#F28E2B">
+                <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]"</bucket>
+              </map>
+              <map to="#E15759">
+                <bucket>"[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA50:qk]"</bucket>
+              </map>
+            </encoding>
+          </style-rule>
+          <style-rule element="table">
+            <format attr="show-null-value-warning" value="false" />
+          </style-rule>
+          <style-rule element="legend-title-text">
+            <format attr="color" field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]" value="Measure Names">
+              <formatted-text>
+                <run>Measure Names</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="size" value="2.022099494934082" />
+                <format attr="mark-color" value="#000000" />
+                <format attr="mark-labels-cull" value="false" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Multiple Values]</rows>
+        <cols>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[none:Date:qk]</cols>
+      </table>
+      <simple-id uuid="{0C60F3B0-7F6F-4AC5-A2DC-C47110DE179F}" />
+    </worksheet>
+    <worksheet name="Session Returns">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial" fontsize="16">HDFC Bank | Average Intraday Bar Return</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="HDFCBANK_cleaned_analytics" name="federated.0c8y5nm0d1sibq15tl9zu1ojgj4w" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0c8y5nm0d1sibq15tl9zu1ojgj4w">
+            <column caption="Bar Return Pct" datatype="real" name="[BarReturnPct]" role="measure" type="quantitative" />
+            <column caption="Return Direction" datatype="string" name="[Calculation_1213096255152128]" role="measure" type="nominal">
+              <calculation class="tableau" formula="IF AVG([BarReturnPct]) &gt;= 0 THEN &quot;Positive&quot;&#13;&#10;ELSE &quot;Negative&quot;&#13;&#10;END" />
+            </column>
+            <column datatype="datetime" name="[Date]" role="dimension" type="ordinal" />
+            <column caption="Session Date" datatype="date" name="[SessionDate]" role="dimension" type="ordinal" />
+            <column-instance column="[BarReturnPct]" derivation="Avg" name="[avg:BarReturnPct:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[SessionDate]" derivation="Day" name="[dy:SessionDate:ok]" pivot="key" type="ordinal" />
+            <column-instance column="[Calculation_1213096255152128]" derivation="User" name="[usr:Calculation_1213096255152128:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]">
+            <groupfilter function="level-members" level="[Date]" user:ui-action-filter="[Action2_D7318EE30228499D8780E2CD9C31AE38]" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <manual-sort column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]" direction="ASC">
+            <dictionary>
+              <bucket>"Positive"</bucket>
+              <bucket>"Negative"</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <format attr="title" class="0" field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:BarReturnPct:qk]" scope="rows" value="Bar Return" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="has-stroke" value="true" />
+                <format attr="stroke-color" value="#000000" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:BarReturnPct:qk]</rows>
+        <cols>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[dy:SessionDate:ok]</cols>
+      </table>
+      <simple-id uuid="{87374529-D5DD-4D2B-9B83-24B9D03A8379}" />
+    </worksheet>
+    <worksheet name="Session Volume">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial" fontsize="16">HDFC Bank | Trading Volume by Session</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="HDFCBANK_cleaned_analytics" name="federated.0c8y5nm0d1sibq15tl9zu1ojgj4w" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0c8y5nm0d1sibq15tl9zu1ojgj4w">
+            <column datatype="datetime" name="[Date]" role="dimension" type="ordinal" />
+            <column caption="Session Date" datatype="date" name="[SessionDate]" role="dimension" type="ordinal" />
+            <column datatype="integer" name="[Volume]" role="measure" type="quantitative" />
+            <column-instance column="[SessionDate]" derivation="Day" name="[dy:SessionDate:ok]" pivot="key" type="ordinal" />
+            <column-instance column="[Volume]" derivation="Sum" name="[sum:Volume:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]">
+            <groupfilter function="level-members" level="[Date]" user:ui-action-filter="[Action2_D7318EE30228499D8780E2CD9C31AE38]" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <slices>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <format attr="title" class="0" field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Volume:qk]" scope="rows" value="Total Trading Volume" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="width" field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[dy:SessionDate:ok]" value="68" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#0d9488" />
+                <format attr="mark-transparency" value="255" />
+                <format attr="has-stroke" value="true" />
+                <format attr="stroke-color" value="#000000" />
+              </style-rule>
+              <style-rule element="pane">
+                <format attr="minwidth" value="-1" />
+                <format attr="maxwidth" value="-1" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Volume:qk]</rows>
+        <cols>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[dy:SessionDate:ok]</cols>
+      </table>
+      <simple-id uuid="{9B694406-290E-4DE6-8E40-11E8D7474266}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder="true" name="Dashboard 1">
+      <style />
+      <size maxheight="850" maxwidth="1200" minheight="850" minwidth="1200" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" id="2" type-v2="layout-basic" w="100000" x="0" y="0">
+          <zone h="98118" id="37" param="vert" type-v2="layout-flow" w="98666" x="667" y="941">
+            <zone h="98118" id="32" param="vert" type-v2="layout-flow" w="98666" x="667" y="941">
+              <zone h="98118" id="30" param="vert" type-v2="layout-flow" w="98666" x="667" y="941">
+                <zone h="98118" id="28" param="vert" type-v2="layout-flow" w="98666" x="667" y="941">
+                  <zone h="98118" id="25" param="horz" type-v2="layout-flow" w="98666" x="667" y="941">
+                    <zone h="98118" id="23" param="vert" type-v2="layout-flow" w="2667" x="667" y="941">
+                      <zone h="98118" id="21" param="vert" type-v2="layout-flow" w="2667" x="667" y="941">
+                        <zone h="98118" id="19" param="vert" type-v2="layout-flow" w="2667" x="667" y="941">
+                          <zone h="98118" id="17" param="vert" type-v2="layout-flow" w="2667" x="667" y="941">
+                            <zone h="98118" id="15" param="vert" type-v2="layout-flow" w="2667" x="667" y="941">
+                              <zone h="98118" id="13" param="horz" type-v2="layout-flow" w="2667" x="667" y="941">
+                                <zone h="98118" id="10" param="horz" type-v2="layout-flow" w="2667" x="667" y="941">
+                                  <zone h="98118" id="5" param="horz" type-v2="layout-flow" w="2667" x="667" y="941">
+                                    <zone h="98118" id="3" type-v2="layout-basic" w="2667" x="667" y="941" />
+                                  </zone>
+                                </zone>
+                              </zone>
+                            </zone>
+                          </zone>
+                        </zone>
+                      </zone>
+                    </zone>
+                    <zone fixed-size="1152" h="98118" id="24" is-fixed="true" param="vert" type-v2="layout-flow" w="95999" x="3334" y="941">
+                      <zone fixed-size="103" h="13059" id="26" is-fixed="true" type-v2="text" w="95999" x="3334" y="941">
+                        <formatted-text>
+                          <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">🏦 HDFC BANK STOCK ANALYTICS
+</run>
+                          <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">Historical market analysis · April–May 2023</run>
+                        </formatted-text>
+                        <zone-style>
+                          <format attr="border-color" value="#000000" />
+                          <format attr="border-style" value="none" />
+                          <format attr="border-width" value="0" />
+                          <format attr="margin" value="4" />
+                        </zone-style>
+                      </zone>
+                    </zone>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr="border-color" value="#000000" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="0" />
+            <format attr="margin" value="8" />
+          </zone-style>
+        </zone>
+        <zone h="43412" id="7" name="Session Volume" show-title="false" w="51833" x="417" y="56000" />
+        <zone h="43647" id="8" name="Session Returns" show-title="false" w="46167" x="52833" y="55882" />
+        <zone h="32588" id="11" name="HDFC Bank | Closing Price &amp; Moving Averages" show-title="false" w="98250" x="500" y="18941" />
+        <zone forceUpdate="true" h="3529" id="33" type-v2="text" w="23917" x="13583" y="52471">
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">📊 Session Volume</run>
+          </formatted-text>
+        </zone>
+        <zone h="4588" id="34" type-v2="text" w="24500" x="65667" y="52000">
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">↕️ Session Returns</run>
+          </formatted-text>
+        </zone>
+        <zone h="9176" id="35" type-v2="text" w="61700" x="8083" y="11765">
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">Closing Price &amp; Moving Averages</run>
+          </formatted-text>
+        </zone>
+        <zone h="9176" id="36" type-v2="text" w="30000" x="69500" y="11765">
+          <formatted-text>
+            <run bold="true" fontalignment="2" fontcolor="#4E79A7" fontsize="12">● Close</run>
+            <run bold="true" fontalignment="2" fontcolor="#F28E2B" fontsize="12"> ● SMA20</run>
+            <run bold="true" fontalignment="2" fontcolor="#E15759" fontsize="12"> ● SMA50</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated="true" name="Phone">
+          <size maxheight="1150" minheight="1150" sizing-mode="vscroll" />
+          <zones>
+            <zone h="100000" id="39" type-v2="layout-basic" w="100000" x="0" y="0">
+              <zone h="98118" id="38" param="vert" type-v2="layout-flow" w="98666" x="667" y="941">
+                <zone fixed-size="103" h="13059" id="26" type-v2="text" w="95999" x="3334" y="941">
+                  <formatted-text>
+                    <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">🏦 HDFC BANK STOCK ANALYTICS</run>
+                    <run fontalignment="1">Æ
+</run>
+                    <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">Historical market analysis · April–May 2023</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone h="9176" id="35" type-v2="text" w="87333" x="8083" y="11765">
+                  <formatted-text>
+                    <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">Closing Price &amp; Moving Averages</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="277" h="32588" id="11" is-fixed="true" name="HDFC Bank | Closing Price &amp; Moving Averages" w="98250" x="500" y="18941">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone h="4588" id="34" type-v2="text" w="24500" x="65667" y="52000">
+                  <formatted-text>
+                    <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">↕️ Session Returns</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate="true" h="3529" id="33" type-v2="text" w="23917" x="13583" y="52471">
+                  <formatted-text>
+                    <run bold="true" fontalignment="1" fontcolor="#000000" fontname="Arial Black" fontsize="16">📊 Session Volume</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="43647" id="8" is-fixed="true" name="Session Returns" w="46167" x="52833" y="55882">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="43412" id="7" is-fixed="true" name="Session Volume" w="51833" x="417" y="56000">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr="border-color" value="#000000" />
+                <format attr="border-style" value="none" />
+                <format attr="border-width" value="0" />
+                <format attr="margin" value="8" />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid="{4AAFB353-C279-4250-8D38-214B6E6B882A}" />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor="1.25" source-height="37">
+    <window class="dashboard" maximized="true" name="Dashboard 1">
+      <viewpoints>
+        <viewpoint name="HDFC Bank | Closing Price &amp; Moving Averages">
+        </viewpoint>
+        <viewpoint name="Session Returns">
+          <zoom type="entire-view" />
+          <highlight field="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]">
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name="Session Volume">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{8CB9D52F-BD38-4A48-9B05-DACFA91A3CFE}" />
+    </window>
+    <window class="worksheet" name="Session Volume">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[yr:SessionDate:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{85A8338B-650C-4ACE-A208-0BC843AFD9D3}" />
+    </window>
+    <window class="worksheet" name="Session Returns">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card pane-specification-id="0" param="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]" type="color" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]</field>
+            <field>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[yr:SessionDate:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{89DA0B81-FC6D-4C78-9083-FD191414DB86}" />
+    </window>
+    <window class="worksheet" name="HDFC Bank | Closing Price &amp; Moving Averages">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+            <card type="measures" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card pane-specification-id="0" param="[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]" type="color" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]</field>
+            <field>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Multiple Values]</field>
+            <field>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{DA85003D-D17B-43CE-BC1E-AC6656F2865A}" />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height="192" name="Dashboard 1" width="192">
+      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
+    </thumbnail>
+    <thumbnail height="192" name="HDFC Bank | Closing Price &amp; Moving Averages" width="192">
+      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
+      wzCIRE1M5WNG+2l0WhjK5MbVS9IRJs6EY7dE+r6H1grTVLieTyRi4bsehmlhGEoCIM4E6QkW
+      oSajU4SaBECEmgRAhJoEQISaBECEmgRAhJoEQISaBECEmgRAhJoEQISaBECEmgRAhJoEQISa
+      BECE2rEDoLVPuVzF79qs5TfRWlPczNOy3V7WJ8SJOmY/gGZzdZmtqkM2bjA20ke+2CKVG6Rd
+      2+OqnCZVnBHH6gn2nCYbuw3crk0mOUy6P0vrwSZj0zO4zYr0BIsz43g9wQcDe7NQIG5qStU6
+      E+fOs7mRJ5nu5/y5cdkCiDNBWiJFqMnoFKEmARChJgEQoSYBEKEmARChJgEQoSYBEKEmARCh
+      JgEQoSYBEKEmARChJgEQoSYBEKEmARChJgEQoXbs06Q+ebxI09YM9EWpVuuMTM2wtbFJIpPl
+      8ux0r+sU4kQcKwBKKYaHhrB3atgu3Lg5z+237jH36suU5TSp4gw5VkdY4Du89Z0fMjc/T6u6
+      RySicYMkTuCD73P96mXpCBNnwjF7ggPsjg3KIBa16DguyWQcp9PBjMSIWKYEQJwJ0hMsQk1G
+      pwg1CYAINQmACDUJgAg1CYAINQmACDUJgAg1CYAINQmACDUJgAg1CYAItd4FQPs8ebzIXqXR
+      s1kKcdJ6FoD6bpH44ATl3WKvZinEietZAIIgwDRNVK9mKMQp6FkAsiNj1LfzpHODvZqlECfu
+      RPoBnm2FVEq2CeLFdaJHgT5o8H9Q5n5RFn/Rbb7v92x+x/2bD+p97vWy9rKGX+S4dR9Ww2k9
+      D3D0sXBiHWGnKQiC5955JjW8GDW8N5w/7J7HxyIAQhzX2XsjTAc8WV4kv7UDgGs3ebi4cmoP
+      b7fqvPtwEa0Dlh/cpdJ2AfDtGu8urJ1KDbVSkcdPNgjcDo8ePqRUbQJQ2d0gv1U6hQoC1lYe
+      83BpBbtZ4/6jpae3rC49ot7unngFvmuztLDAar7AXnGTxccreAGA5sG9u3gfcr1+rO8Fep6c
+      Roliqcm5RBatYbe4Tdd18d0Gd++vE08msPw20b5hZiZHe/74ZiSOyf5+ZiYRx/F8IMLm5i4m
+      Pna7xdLyY6x4BstrEu0bY2ZypKc1JNJZvJ08G6s1fDO2v9+tNaVqB1+3qRtt1qsd0qk+atur
+      TMxeZziX6WEFislz07z7cBEzOoWhvf2rdUDXc9kublNVDp12i8zgOIXCBlevv0QqFulZBYYV
+      ZfrcBEvr22xXigyPTgEat13BR7FTatLaW6PT1Yzk0mzVPV6+funn1vhnbgtgmBbDo+N0mlU0
+      sL23C3aFze0K2aEJ8G2MWJLpExj8AJFoFAUoZRCNHjyhWlMq79Gpldkq1ciNjIPXxYylej74
+      AaKx6EEtMcanpinvbqG1y05xm9LuHvW2w9SFi3QadTK54R4PfkAHLDxaYP7q1af/D4BWeYu9
+      ps/u3g6+NrgwPUalXGf83PmeDn4Az2mxtLrFtStzZPoHGem3KO612Nos4mvNdrGAFU0y1Jeg
+      1Xa4eHnu0MF+9l4DaM3OdoHAiDM6nKPV6pBKJWhVt7i7uMf8/BwxS5FKJU/k4evlXQo7JYaG
+      h6nu7aGiSS6cn6TdtkklY1R391jO55m9dJW4CclUquc1bBfyVOptpmZmqGwXSA+OkY0rOkGE
+      KB67+RV2vRiXZ8+jXbv3NQQuyyurBGaM4b44xd0yw2NTxCOQSKawWy3W1peJJQc4NzGKryF+
+      ENpecTtNVvIFkpl+BlIRdipNZqanaLdapNJpWs0mK0sPGRidZjiXxoiliBySgLMXgA+iAzwf
+      LOv5btR0EOBrjWWaz62GwPPAtDCe41swnudhWc93D/vD1PDxCYAQx3DmXgMI0UsSgI8hrTWN
+      eo2u6/3c9c/ynDbf+95btO0ujWYbHfiUSmW0hlajRqvj0LXblKt1drfW+cn9hdNcjFNx5g6D
+      il/Od1r83d/+DX3ZQd788pdZXVpg5sIs/+urX+U//qffZ2Nlgdlrt4h1a9hmirWFu3z/x/e5
+      eG6EmuOQHZim266wvrnHG69f4/7dO1z+zO+wvfkArl953ovXU7IF+FjSTM7O8+mr4yyubLC3
+      t8O3fnCHZDLFzsIPuPN4g//zr//+9N5jo0OMTc9Sa9i8+Zu/QXm3RF/EZ+7KPCMjI5QbHTKJ
+      3h7GfFFIAD6OlMH22iK3l2sMWk26JMj1p0lYATo5QCIa4frVS0/v/s1/+zdcz2Vmcpj//Y//
+      zOTEAN99ZxnH6bC0uMhgro9m23mOC3Ry5CjQx53WBFpjGMbT1wBaa5RSuK0yX/9/P+TNL/4W
+      cev99/3pn2u01pR3NvnRgyf85hf+w3NakJMhARCh9v8BaPLafE/GSOwAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height="192" name="Session Returns" width="192">
+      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
+      RK5CYII=
+    </thumbnail>
+    <thumbnail height="192" name="Session Volume" width="192">
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

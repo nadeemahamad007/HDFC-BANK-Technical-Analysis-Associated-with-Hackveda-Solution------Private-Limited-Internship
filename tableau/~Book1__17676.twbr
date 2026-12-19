@@ -1,0 +1,1541 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+    <color-palette custom='true' name='Return Direction' type='regular'>
+      <color>#e85d75</color>
+      <color>#0d9488</color>
+    </color-palette>
+  </preferences>
+  <datasources>
+    <datasource caption='HDFCBANK_cleaned_analytics' inline='true' name='federated.0c8y5nm0d1sibq15tl9zu1ojgj4w' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='HDFCBANK_cleaned_analytics' name='textscan.0yy3g4w1uzi9qe1ezyu3g13f1jka'>
+            <connection class='textscan' directory='C:/Users/nadee/Downloads/HDFCBANK_Dual_Dashboard_Project_Pro_Readme_Screenshots/data' filename='HDFCBANK_cleaned_analytics.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0yy3g4w1uzi9qe1ezyu3g13f1jka' name='HDFCBANK_cleaned_analytics.csv' table='[HDFCBANK_cleaned_analytics#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='datetime' name='Date' ordinal='0' />
+            <column datatype='real' name='Open' ordinal='1' />
+            <column datatype='real' name='High' ordinal='2' />
+            <column datatype='real' name='Low' ordinal='3' />
+            <column datatype='real' name='Close' ordinal='4' />
+            <column datatype='integer' name='Volume' ordinal='5' />
+            <column datatype='date' name='SessionDate' ordinal='6' />
+            <column datatype='datetime' name='Time' ordinal='7' />
+            <column datatype='integer' name='Year' ordinal='8' />
+            <column datatype='string' name='Month' ordinal='9' />
+            <column datatype='string' name='DayOfWeek' ordinal='10' />
+            <column datatype='real' name='BarReturnPct' ordinal='11' />
+            <column datatype='real' name='PriceChange' ordinal='12' />
+            <column datatype='real' name='SMA20' ordinal='13' />
+            <column datatype='real' name='SMA50' ordinal='14' />
+            <column datatype='real' name='EMA20' ordinal='15' />
+            <column datatype='real' name='EMA50' ordinal='16' />
+            <column datatype='real' name='Range' ordinal='17' />
+            <column datatype='real' name='RangePct' ordinal='18' />
+            <column datatype='real' name='TypicalPrice' ordinal='19' />
+            <column datatype='real' name='VWAP' ordinal='20' />
+            <column datatype='real' name='RSI14' ordinal='21' />
+            <column datatype='real' name='MACD' ordinal='22' />
+            <column datatype='real' name='MACDSignal' ordinal='23' />
+            <column datatype='real' name='MACDHist' ordinal='24' />
+            <column datatype='real' name='BBUpper' ordinal='25' />
+            <column datatype='real' name='BBLower' ordinal='26' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Open</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Open]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Open</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>High</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[High]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>High</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Low</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Low]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Low</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Close]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Close</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Volume</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Volume]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Volume</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SessionDate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[SessionDate]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>SessionDate</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time</remote-name>
+            <remote-type>134</remote-type>
+            <local-name>[Time]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Time</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Hour</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Month]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Month</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DayOfWeek</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DayOfWeek]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>DayOfWeek</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BarReturnPct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BarReturnPct]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>BarReturnPct</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PriceChange</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PriceChange]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>PriceChange</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SMA20</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SMA20]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>SMA20</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SMA50</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SMA50]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>SMA50</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EMA20</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[EMA20]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>EMA20</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EMA50</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[EMA50]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>EMA50</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Range</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Range]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>Range</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RangePct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RangePct]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>RangePct</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TypicalPrice</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TypicalPrice]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>TypicalPrice</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VWAP</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VWAP]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>VWAP</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RSI14</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RSI14]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>RSI14</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MACD</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MACD]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>MACD</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MACDSignal</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MACDSignal]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>MACDSignal</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MACDHist</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MACDHist]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>MACDHist</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BBUpper</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BBUpper]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>BBUpper</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BBLower</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BBLower]</local-name>
+            <parent-name>[HDFCBANK_cleaned_analytics.csv]</parent-name>
+            <remote-alias>BBLower</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='BB Lower' datatype='real' name='[BBLower]' role='measure' type='quantitative' />
+      <column caption='BB Upper' datatype='real' name='[BBUpper]' role='measure' type='quantitative' />
+      <column caption='Bar Return Pct' datatype='real' name='[BarReturnPct]' role='measure' type='quantitative' />
+      <column caption='Return Direction' datatype='string' name='[Calculation_1213096255152128]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='IF AVG([BarReturnPct]) &gt;= 0 THEN &quot;Positive&quot;&#13;&#10;ELSE &quot;Negative&quot;&#13;&#10;END' />
+      </column>
+      <column datatype='real' name='[Close]' role='measure' type='quantitative' />
+      <column datatype='datetime' name='[Date]' role='dimension' type='ordinal' />
+      <column caption='Day Of Week' datatype='string' name='[DayOfWeek]' role='dimension' type='nominal' />
+      <column caption='Ema20' datatype='real' name='[EMA20]' role='measure' type='quantitative' />
+      <column caption='Ema50' datatype='real' name='[EMA50]' role='measure' type='quantitative' />
+      <column datatype='real' name='[High]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Low]' role='measure' type='quantitative' />
+      <column caption='MACD Hist' datatype='real' name='[MACDHist]' role='measure' type='quantitative' />
+      <column caption='MACD Signal' datatype='real' name='[MACDSignal]' role='measure' type='quantitative' />
+      <column caption='Macd' datatype='real' name='[MACD]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Open]' role='measure' type='quantitative' />
+      <column caption='Price Change' datatype='real' name='[PriceChange]' role='measure' type='quantitative' />
+      <column caption='Rsi14' datatype='real' name='[RSI14]' role='measure' type='quantitative' />
+      <column caption='Range Pct' datatype='real' name='[RangePct]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Range]' role='measure' type='quantitative' />
+      <column caption='Sma20' datatype='real' name='[SMA20]' role='measure' type='quantitative' />
+      <column caption='Sma50' datatype='real' name='[SMA50]' role='measure' type='quantitative' />
+      <column caption='Session Date' datatype='date' name='[SessionDate]' role='dimension' type='ordinal' />
+      <column aggregation='Hour' datatype='datetime' name='[Time]' role='dimension' type='ordinal' />
+      <column caption='Typical Price' datatype='real' name='[TypicalPrice]' role='measure' type='quantitative' />
+      <column caption='Vwap' datatype='real' name='[VWAP]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Volume]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='HDFCBANK_cleaned_analytics.csv' datatype='table' name='[__tableau_internal_object_id__].[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]' role='measure' type='quantitative' />
+      <column-instance column='[__tableau_internal_object_id__].[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[BarReturnPct]' derivation='Avg' name='[avg:BarReturnPct:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Close]' derivation='Avg' name='[avg:Close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[SMA20]' derivation='Avg' name='[avg:SMA20:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[SMA50]' derivation='Avg' name='[avg:SMA50:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Volume]' derivation='Avg' name='[avg:Volume:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Volume]' derivation='Count' name='[cnt:Volume:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[BBLower]' derivation='Sum' name='[sum:BBLower:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[BBUpper]' derivation='Sum' name='[sum:BBUpper:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[BarReturnPct]' derivation='Sum' name='[sum:BarReturnPct:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Close]' derivation='Sum' name='[sum:Close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[EMA20]' derivation='Sum' name='[sum:EMA20:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[EMA50]' derivation='Sum' name='[sum:EMA50:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[High]' derivation='Sum' name='[sum:High:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Low]' derivation='Sum' name='[sum:Low:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[MACD]' derivation='Sum' name='[sum:MACD:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[MACDHist]' derivation='Sum' name='[sum:MACDHist:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[MACDSignal]' derivation='Sum' name='[sum:MACDSignal:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Open]' derivation='Sum' name='[sum:Open:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[PriceChange]' derivation='Sum' name='[sum:PriceChange:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[RSI14]' derivation='Sum' name='[sum:RSI14:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Range]' derivation='Sum' name='[sum:Range:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[RangePct]' derivation='Sum' name='[sum:RangePct:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[SMA20]' derivation='Sum' name='[sum:SMA20:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[SMA50]' derivation='Sum' name='[sum:SMA50:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[TypicalPrice]' derivation='Sum' name='[sum:TypicalPrice:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[VWAP]' derivation='Sum' name='[sum:VWAP:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Volume]' derivation='Sum' name='[sum:Volume:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1213096255152128]' derivation='User' name='[usr:Calculation_1213096255152128:nk]' pivot='key' type='nominal' />
+      <group caption='Action (Date)' hidden='true' name='[Action (Date)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Date]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/nadee/Downloads/HDFCBANK_Dual_Dashboard_Project_Pro_Readme_Screenshots/data/HDFCBANK_cleaned_analytics.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/04/2026 03:42:01 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>0</ordinal>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Open</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Open]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Open</remote-alias>
+              <ordinal>1</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>654</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>High</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[High]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>High</remote-alias>
+              <ordinal>2</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>613</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Low</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Low]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Low</remote-alias>
+              <ordinal>3</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>646</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Close</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Close]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Close</remote-alias>
+              <ordinal>4</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>660</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Volume</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Volume]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Volume</remote-alias>
+              <ordinal>5</ordinal>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1339</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SessionDate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[SessionDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SessionDate</remote-alias>
+              <ordinal>6</ordinal>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Time</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[Time]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time</remote-alias>
+              <ordinal>7</ordinal>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>76</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Year</remote-alias>
+              <ordinal>8</ordinal>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Month</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Month</remote-alias>
+              <ordinal>9</ordinal>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DayOfWeek</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[DayOfWeek]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DayOfWeek</remote-alias>
+              <ordinal>10</ordinal>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BarReturnPct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[BarReturnPct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BarReturnPct</remote-alias>
+              <ordinal>11</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1227</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>PriceChange</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[PriceChange]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PriceChange</remote-alias>
+              <ordinal>12</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>248</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SMA20</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[SMA20]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SMA20</remote-alias>
+              <ordinal>13</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1149</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SMA50</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[SMA50]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SMA50</remote-alias>
+              <ordinal>14</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1189</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>EMA20</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[EMA20]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EMA20</remote-alias>
+              <ordinal>15</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>EMA50</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[EMA50]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EMA50</remote-alias>
+              <ordinal>16</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Range</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Range]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Range</remote-alias>
+              <ordinal>17</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>184</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>RangePct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[RangePct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>RangePct</remote-alias>
+              <ordinal>18</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1293</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TypicalPrice</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TypicalPrice]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TypicalPrice</remote-alias>
+              <ordinal>19</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>977</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>VWAP</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[VWAP]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>VWAP</remote-alias>
+              <ordinal>20</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1339</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>RSI14</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[RSI14]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>RSI14</remote-alias>
+              <ordinal>21</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1251</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MACD</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MACD]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MACD</remote-alias>
+              <ordinal>22</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MACDSignal</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MACDSignal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MACDSignal</remote-alias>
+              <ordinal>23</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MACDHist</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MACDHist]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MACDHist</remote-alias>
+              <ordinal>24</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1351</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BBUpper</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[BBUpper]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BBUpper</remote-alias>
+              <ordinal>25</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1307</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BBLower</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[BBLower]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BBLower</remote-alias>
+              <ordinal>26</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1307</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BBWidthPct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[BBWidthPct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BBWidthPct</remote-alias>
+              <ordinal>27</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1307</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ATR14</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ATR14]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ATR14</remote-alias>
+              <ordinal>28</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1335</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>OBV</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[OBV]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>OBV</remote-alias>
+              <ordinal>29</ordinal>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1270</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Low:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Volume:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[cnt:Volume:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:BBLower:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Close:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Volume:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[__tableau_internal_object_id__].[cnt:HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3:qk]&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Open:qk]&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:MACDHist:qk]&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:EMA20:qk]&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:BBUpper:qk]&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:VWAP:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:RSI14:qk]&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:EMA50:qk]&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:PriceChange:qk]&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Range:qk]&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:TypicalPrice:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA50:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:MACDSignal:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:SMA50:qk]&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:High:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:BarReturnPct:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:BarReturnPct:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:SMA20:qk]&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:RangePct:qk]&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:MACD:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[usr:Calculation_1213096255152128:nk]' palette='Return Direction' type='palette'>
+            <map to='#0d9488'>
+              <bucket>&quot;Positive&quot;</bucket>
+            </map>
+            <map to='#e85d75'>
+              <bucket>&quot;Negative&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='Date' />
+        <field-sort-custom-order field='Calculation_1213096255152128' />
+        <field-sort-custom-order field='Open' />
+        <field-sort-custom-order field='High' />
+        <field-sort-custom-order field='Low' />
+        <field-sort-custom-order field='Close' />
+        <field-sort-custom-order field='Volume' />
+        <field-sort-custom-order field='SessionDate' />
+        <field-sort-custom-order field='Time' />
+        <field-sort-custom-order field='Year' />
+        <field-sort-custom-order field='Month' />
+        <field-sort-custom-order field='DayOfWeek' />
+        <field-sort-custom-order field='BarReturnPct' />
+        <field-sort-custom-order field='PriceChange' />
+        <field-sort-custom-order field='SMA20' />
+        <field-sort-custom-order field='SMA50' />
+        <field-sort-custom-order field='EMA20' />
+        <field-sort-custom-order field='EMA50' />
+        <field-sort-custom-order field='Range' />
+        <field-sort-custom-order field='RangePct' />
+        <field-sort-custom-order field='TypicalPrice' />
+        <field-sort-custom-order field='VWAP' />
+        <field-sort-custom-order field='RSI14' />
+        <field-sort-custom-order field='MACD' />
+        <field-sort-custom-order field='MACDSignal' />
+        <field-sort-custom-order field='MACDHist' />
+        <field-sort-custom-order field='BBUpper' />
+        <field-sort-custom-order field='BBLower' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Multiple Values' />
+      </field-sort-info>
+      <object-graph>
+        <objects>
+          <object caption='HDFCBANK_cleaned_analytics.csv' id='HDFCBANK_cleaned_analytics.csv_D14B4172FA294CD38962A21B6433B6C3'>
+            <properties context=''>
+              <relation connection='textscan.0yy3g4w1uzi9qe1ezyu3g13f1jka' name='HDFCBANK_cleaned_analytics.csv' table='[HDFCBANK_cleaned_analytics#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='datetime' name='Date' ordinal='0' />
+                  <column datatype='real' name='Open' ordinal='1' />
+                  <column datatype='real' name='High' ordinal='2' />
+                  <column datatype='real' name='Low' ordinal='3' />
+                  <column datatype='real' name='Close' ordinal='4' />
+                  <column datatype='integer' name='Volume' ordinal='5' />
+                  <column datatype='date' name='SessionDate' ordinal='6' />
+                  <column datatype='datetime' name='Time' ordinal='7' />
+                  <column datatype='integer' name='Year' ordinal='8' />
+                  <column datatype='string' name='Month' ordinal='9' />
+                  <column datatype='string' name='DayOfWeek' ordinal='10' />
+                  <column datatype='real' name='BarReturnPct' ordinal='11' />
+                  <column datatype='real' name='PriceChange' ordinal='12' />
+                  <column datatype='real' name='SMA20' ordinal='13' />
+                  <column datatype='real' name='SMA50' ordinal='14' />
+                  <column datatype='real' name='EMA20' ordinal='15' />
+                  <column datatype='real' name='EMA50' ordinal='16' />
+                  <column datatype='real' name='Range' ordinal='17' />
+                  <column datatype='real' name='RangePct' ordinal='18' />
+                  <column datatype='real' name='TypicalPrice' ordinal='19' />
+                  <column datatype='real' name='VWAP' ordinal='20' />
+                  <column datatype='real' name='RSI14' ordinal='21' />
+                  <column datatype='real' name='MACD' ordinal='22' />
+                  <column datatype='real' name='MACDSignal' ordinal='23' />
+                  <column datatype='real' name='MACDHist' ordinal='24' />
+                  <column datatype='real' name='BBUpper' ordinal='25' />
+                  <column datatype='real' name='BBLower' ordinal='26' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 2 (generated)' name='[Action2_552D120632274E5B8F44AAF5989B7F25]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Session Returns' />
+      <command command='tsc:tsl-filter'>
+        <param name='exclude' value='HDFC Bank | Closing Price &amp; Moving Averages' />
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 1 (generated)' name='[Action2_D7318EE30228499D8780E2CD9C31AE38]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='HDFC Bank | Closing Price &amp; Moving Averages' />
+      <command command='tsc:tsl-filter'>
+        <param name='exclude' value='HDFC Bank | Closing Price &amp; Moving Averages' />
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet lock-quick-filters='true' name='HDFC Bank | Closing Price &amp; Moving Averages'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial'>HDFC Bank | Closing Price &amp; Moving Averages</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='HDFCBANK_cleaned_analytics' name='federated.0c8y5nm0d1sibq15tl9zu1ojgj4w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0c8y5nm0d1sibq15tl9zu1ojgj4w'>
+            <column datatype='real' name='[Close]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Sma20' datatype='real' name='[SMA20]' role='measure' type='quantitative' />
+            <column caption='Sma50' datatype='real' name='[SMA50]' role='measure' type='quantitative' />
+            <column-instance column='[Close]' derivation='Avg' name='[avg:Close:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[SMA20]' derivation='Avg' name='[avg:SMA20:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[SMA50]' derivation='Avg' name='[avg:SMA50:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Close]' derivation='Sum' name='[sum:Close:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA50:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:Close:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA50:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:SMA20:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Multiple Values]' scope='rows' value='Price (₹)' />
+            <encoding attr='space' class='0' field='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[none:Date:qk]' field-type='quantitative' max='#2023-04-08 21:32:37.351#' min='#2023-03-07 13:39:23.633#' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Multiple Values]' field-type='quantitative' max='1878.8278106382024' min='88.676238850180667' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]' value='Measure Names'>
+              <formatted-text>
+                <run>Measure Names</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]' />
+              <lod column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Close:qk]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2.022099494934082' />
+                <format attr='mark-color' value='#000000' />
+                <format attr='mark-labels-cull' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Multiple Values]</rows>
+        <cols>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[none:Date:qk]</cols>
+      </table>
+      <simple-id uuid='{0C60F3B0-7F6F-4AC5-A2DC-C47110DE179F}' />
+    </worksheet>
+    <worksheet name='Session Returns'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial' fontsize='16'>HDFC Bank | Average Intraday Bar Return</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='HDFCBANK_cleaned_analytics' name='federated.0c8y5nm0d1sibq15tl9zu1ojgj4w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0c8y5nm0d1sibq15tl9zu1ojgj4w'>
+            <column caption='Bar Return Pct' datatype='real' name='[BarReturnPct]' role='measure' type='quantitative' />
+            <column caption='Return Direction' datatype='string' name='[Calculation_1213096255152128]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='IF AVG([BarReturnPct]) &gt;= 0 THEN &quot;Positive&quot;&#13;&#10;ELSE &quot;Negative&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='datetime' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Session Date' datatype='date' name='[SessionDate]' role='dimension' type='ordinal' />
+            <column-instance column='[BarReturnPct]' derivation='Avg' name='[avg:BarReturnPct:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[SessionDate]' derivation='Day' name='[dy:SessionDate:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_1213096255152128]' derivation='User' name='[usr:Calculation_1213096255152128:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]'>
+            <groupfilter function='level-members' level='[Date]' user:ui-action-filter='[Action2_D7318EE30228499D8780E2CD9C31AE38]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <manual-sort column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Positive&quot;</bucket>
+              <bucket>&quot;Negative&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#000000' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[avg:BarReturnPct:qk]</rows>
+        <cols>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[dy:SessionDate:ok]</cols>
+      </table>
+      <simple-id uuid='{87374529-D5DD-4D2B-9B83-24B9D03A8379}' />
+    </worksheet>
+    <worksheet name='Session Volume'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial' fontsize='16'>HDFC Bank | Trading Volume by Session</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='HDFCBANK_cleaned_analytics' name='federated.0c8y5nm0d1sibq15tl9zu1ojgj4w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0c8y5nm0d1sibq15tl9zu1ojgj4w'>
+            <column datatype='datetime' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Session Date' datatype='date' name='[SessionDate]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Volume]' role='measure' type='quantitative' />
+            <column-instance column='[SessionDate]' derivation='Day' name='[dy:SessionDate:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Volume]' derivation='Sum' name='[sum:Volume:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]'>
+            <groupfilter function='level-members' level='[Date]' user:ui-action-filter='[Action2_D7318EE30228499D8780E2CD9C31AE38]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[Action (Date)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Volume:qk]' scope='rows' value='Total Trading Volume' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[dy:SessionDate:ok]' value='68' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#0d9488' />
+                <format attr='mark-transparency' value='255' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#000000' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[sum:Volume:qk]</rows>
+        <cols>[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[dy:SessionDate:ok]</cols>
+      </table>
+      <simple-id uuid='{9B694406-290E-4DE6-8E40-11E8D7474266}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='680' maxwidth='1200' minheight='680' minwidth='1200' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97648' id='37' param='vert' type-v2='layout-flow' w='98666' x='667' y='1176'>
+            <zone h='97648' id='25' param='horz' type-v2='layout-flow' w='98666' x='667' y='1176'>
+              <zone h='97648' id='23' param='vert' type-v2='layout-flow' w='2667' x='667' y='1176'>
+                <zone h='97648' id='13' param='horz' type-v2='layout-flow' w='2667' x='667' y='1176'>
+                  <zone h='97648' id='3' type-v2='layout-basic' w='2667' x='667' y='1176' />
+                </zone>
+              </zone>
+              <zone fixed-size='1152' h='97648' id='24' is-fixed='true' param='vert' type-v2='layout-flow' w='95999' x='3334' y='1176'>
+                <zone fixed-size='103' h='16323' id='26' is-fixed='true' type-v2='text' w='95999' x='3334' y='1176'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>🏦 HDFC BANK STOCK ANALYTICS</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>Historical market analysis · April–May 2023</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='43412' id='7' name='Session Volume' w='51833' x='417' y='56000' />
+        <zone h='43647' id='8' name='Session Returns' w='46167' x='52833' y='55882' />
+        <zone h='32588' id='11' name='HDFC Bank | Closing Price &amp; Moving Averages' w='98250' x='500' y='18941' />
+        <zone forceUpdate='true' h='3529' id='33' type-v2='text' w='23917' x='13583' y='52471'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>📊 Session Volume</run>
+          </formatted-text>
+        </zone>
+        <zone h='4588' id='34' type-v2='text' w='24500' x='65667' y='52000'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>↕️ Session Returns</run>
+          </formatted-text>
+        </zone>
+        <zone h='9176' id='35' type-v2='text' w='87333' x='8083' y='11765'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>Closing Price &amp; Moving Averages</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1150' minheight='1150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='39' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98118' id='38' param='vert' type-v2='layout-flow' w='98666' x='667' y='941'>
+                <zone fixed-size='103' h='13059' id='26' type-v2='text' w='95999' x='3334' y='941'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>🏦 HDFC BANK STOCK ANALYTICS</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>Historical market analysis · April–May 2023</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9176' id='35' type-v2='text' w='87333' x='8083' y='11765'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>Closing Price &amp; Moving Averages</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='277' h='32588' id='11' is-fixed='true' name='HDFC Bank | Closing Price &amp; Moving Averages' w='98250' x='500' y='18941'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4588' id='34' type-v2='text' w='24500' x='65667' y='52000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>↕️ Session Returns</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='3529' id='33' type-v2='text' w='23917' x='13583' y='52471'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Arial Black' fontsize='16'>📊 Session Volume</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43647' id='8' is-fixed='true' name='Session Returns' w='46167' x='52833' y='55882'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43412' id='7' is-fixed='true' name='Session Volume' w='51833' x='417' y='56000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{4AAFB353-C279-4250-8D38-214B6E6B882A}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='37'>
+    <window class='worksheet' name='Session Volume'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{85A8338B-650C-4ACE-A208-0BC843AFD9D3}' />
+    </window>
+    <window class='worksheet' name='Session Returns'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[usr:Calculation_1213096255152128:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{89DA0B81-FC6D-4C78-9083-FD191414DB86}' />
+    </window>
+    <window class='worksheet' maximized='true' name='HDFC Bank | Closing Price &amp; Moving Averages'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0c8y5nm0d1sibq15tl9zu1ojgj4w].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DA85003D-D17B-43CE-BC1E-AC6656F2865A}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='HDFC Bank | Closing Price &amp; Moving Averages' />
+        <viewpoint name='Session Returns'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Session Volume'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{8CB9D52F-BD38-4A48-9B05-DACFA91A3CFE}' />
+    </window>
+  </windows>
+</workbook>
