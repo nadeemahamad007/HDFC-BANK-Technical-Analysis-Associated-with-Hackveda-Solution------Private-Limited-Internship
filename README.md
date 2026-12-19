@@ -316,6 +316,7 @@ pytest -q
 ## 👨‍💻 Author
 
 Nadeem Ahamad
+
 Data Analytics / Data Science project developed in association with Hackveda Solutions Private Limited Internship.
 
 This project was developed as a financial data analytics and dashboarding portfolio project, with reference to learning and internship experience associated with Hackveda Solutions Private Limited.
